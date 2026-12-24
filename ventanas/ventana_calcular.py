@@ -19,6 +19,7 @@ sueldoPorcentajeCuadro = tk.Entry(ventanas)
 sueldoPorcentaje.pack(pady=10)
 sueldoPorcentajeCuadro.pack(pady=10)
 
+# Funcion para calcular el tope de alquiler
 def calcular():
     try:
         valor_sueldo = float(sueldoCuadro.get().replace(",", "."))
